@@ -1,0 +1,10 @@
+D:\Wylf001\Наследование Увайс 3\bin\Debug\Наследование Увайс 3.exe.config
+D:\Wylf001\Наследование Увайс 3\bin\Debug\Наследование Увайс 3.exe
+D:\Wylf001\Наследование Увайс 3\bin\Debug\Наследование Увайс 3.pdb
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование Увайс 3.csproj.AssemblyReference.cache
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование_Увайс_3.Properties.Resources.resources
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование Увайс 3.csproj.GenerateResource.cache
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование Увайс 3.csproj.CoreCompileInputs.cache
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование Увайс 3.exe
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование Увайс 3.pdb
+D:\Wylf001\Наследование Увайс 3\obj\Debug\Наследование_Увайс_3.Form1.resources
