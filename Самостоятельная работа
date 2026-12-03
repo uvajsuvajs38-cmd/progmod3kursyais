@@ -1,0 +1,63 @@
+1 Отнощение между классами
+Наследование
+
+public class Country
+{
+   public virtual Speak() => "Country speaks";
+}
+public class Russia:Country
+{
+   public override string Speak() => "Russia barks";
+}
+
+2 Ассоциация
+
+public class Country
+{
+   public string Name {get; set;}
+}
+public class America
+{
+   private Country enrolledCountry;
+   public void EnrollCountry(Country country)
+   {
+      enrolledCountry = country;
+   }
+   public Country GetCountry()
+   {
+      return enrolledCountry;
+   }
+}
+
+3 Агрегация
+
+public class Continent
+{
+   public string Name {get; set;}
+}
+public class Africa
+{
+   public Continent Continent{get; set;}
+}
+
+4 Композиция
+
+public class Moscow
+{
+   private MoscowRegion livingMoscowRegion;
+   private MoscowRegion korolevregion;
+   
+   public Moscow()
+   {
+      livingMoscowRegion = new MoscowRegion {Name = "Livning MoscowRegion"};
+	  korolevregion = new MoscowRegion {Name = "korolevregion"}
+   }
+   public string GetMoscowRegionInfo()
+   {
+      return livingMoscowRegion.Name + "," + korolevregion.Name;
+   }
+}
+public class MoscowRegion
+{
+   public string Name {get; set;}
+}

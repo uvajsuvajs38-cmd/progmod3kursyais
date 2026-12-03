@@ -1,0 +1,10 @@
+D:\Wylf001\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\Wylf001\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\Wylf001\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\Wylf001\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
